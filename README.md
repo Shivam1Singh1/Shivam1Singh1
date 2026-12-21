@@ -15,26 +15,23 @@
   <a href="https://leetcode.com/u/shivamsingh"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
   <a href="https://auth.geeksforgeeks.org/user/shivamsingh"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
   <a href="mailto:shivamsingh1603mar@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://komarev.com/ghpvc/?username=shivamsingh&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-Software Developer with **1.5 years of experience** in Python, Node.js, and the Frappe Framework, building REST APIs, custom business logic, and background jobs. I work with MariaDB, MySQL, and MongoDB, and have delivered third-party integrations and workflow automation across ERP and e-commerce systems. Solid foundation in DSA and OOP, with a focus on clean, maintainable, and reliable backend code.
+Software Developer with **2+ years of experience** in Python, Node.js, and the Frappe Framework — building REST APIs, custom business logic, and background jobs. I work across ERP and e-commerce systems, delivering third-party integrations and workflow automation, with a focus on clean, maintainable, and reliable backend code.
 
-- 🔭 Currently a **Software Developer at Micro Crispr Pvt. Ltd.**
-- 🌱 Building on **Frappe / ERPNext** — custom doctypes, workflows, and server-side automation
-- 💬 Ask me about **Python, Node.js, Express.js, Frappe, ERPNext, REST APIs, MongoDB, MariaDB**
+- 🌱 Working deep in **Frappe / ERPNext** — custom doctypes, workflows, and server-side automation
 - 🎓 **B.Tech in Computer Science and Engineering**, IIIT Kalyani
-- 📫 Reach me at **shivamsingh1603mar@gmail.com**
+- 📫 **shivamsingh1603mar@gmail.com**
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Skills
 
-**Languages**
+### Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -42,27 +39,33 @@ Software Developer with **1.5 years of experience** in Python, Node.js, and the 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Frameworks**
+### Backend
 
 ![Frappe](https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logoColor=white)
 ![ERPNext](https://img.shields.io/badge/ERPNext-0089FF?style=for-the-badge&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-**Frontend**
+**What I build with it:** REST APIs · custom business logic · background jobs · webhooks and third-party integrations · server-side scripting · custom doctypes, workflows and permissions · ERPNext module customization (Manufacturing, Stock, HRMS, Asset Management)
+
+### Frontend
 
 ![React](https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-**Databases**
+**What I build with it:** responsive UIs · component-based architecture · state management · consuming REST APIs
+
+### Databases
 
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**Tools & Platforms**
+**What I do with it:** schema design · writing and optimizing queries · joins and aggregations · relational and document modelling
+
+### Tools & Platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -72,79 +75,25 @@ Software Developer with **1.5 years of experience** in Python, Node.js, and the 
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-**Core CS** — Data Structures and Algorithms · OOP · DBMS · Operating Systems
+**What I use it for:** version control and branching workflows · containerized development · API testing and debugging · issue tracking and sprint management · working on Linux servers and the command line
 
----
+### Core Computer Science
 
-## 💼 Experience
-
-### Micro Crispr Pvt. Ltd.
-
-**Software Developer** · `2026 – Present`
-
-- Built an **eLab application** on Frappe/ERPNext, available as both a website and an app, to create, store and track experiments and templates digitally, with instant search and a full audit trail.
-- Developed an **HRMS Android app** with Vue.js on Frappe REST APIs, letting **700+ employees** handle attendance, leave and approvals from their phones.
-- Integrated **Zoho Cliq with ERPNext** using REST APIs and webhooks, sending real-time approval notifications to team channels and significantly speeding up approvals by removing manual follow-ups.
-- Built and customized **ERPNext modules** for Manufacturing, Stock, HRMS and Asset Management — turning business requirements into custom doctypes, workflows and server-side logic that automated manual, multi-step processes and reduced errors and turnaround time.
-
-> **Tech:** Python · JavaScript · Vue.js · Frappe · ERPNext · HRMS · MariaDB · Git · Linux · Docker
-
-### BasketHunt Pvt. Ltd.
-
-**SDE Intern — Backend** · `2025` · Remote
-
-- Built **Node.js/Express REST APIs** for an e-commerce platform, including bulk product upload to the warehouse, product deletion and other inventory operations, replacing slow one-by-one product entry.
-- Worked with the team on efficient **MongoDB** handling and integration of backend modules, keeping inventory data consistent.
-
-> **Tech:** Node.js · Express.js · MongoDB · GitHub · Postman
-
-### FreeEscape
-
-**MERN Intern** · `2024`
-
-- Built responsive **React.js UIs** for the IIIT Kalyani Placement Portal and multiple event sites, including the **Status Code 0** hackathon website, working in a team.
-- Performed manual testing for UI responsiveness, input validation and defect identification across modules.
-
-> **Tech:** React.js · GitHub · Manual Testing
-
----
-
-## 🚀 Projects
-
-### 🍔 ZestEats
-
-`React.js` `Tailwind CSS` `Node.js` `Express.js` `MongoDB` `Stripe`
-
-- Built a full-stack **MERN food ordering app** with secure authentication and a role-based admin dashboard.
-- Integrated **Stripe payments** and real-time order tracking for a complete ordering and checkout flow.
-
-### 📈 CoinVista
-
-`React.js` `Context API` `CoinGecko API`
-
-- Built a real-time tracker for the **top 10 cryptocurrencies** using the CoinGecko API, with live price updates.
-- Used optimized API calls and **Context API** state management for a fast, responsive UI.
+| Subject | What it covers |
+|---|---|
+| **Data Structures & Algorithms** | Arrays, strings, linked lists, stacks, queues, trees, graphs, hashing, sorting, searching, recursion, time and space complexity |
+| **Object-Oriented Programming** | Classes and objects, encapsulation, inheritance, polymorphism, abstraction |
+| **DBMS** | ER modelling, normalization, indexing, transactions, ACID properties, SQL |
+| **Operating Systems** | Processes and threads, scheduling, concurrency, deadlocks, memory management |
 
 ---
 
 ## 🎓 Education
 
-**Indian Institute of Information Technology, Kalyani**
-<br/>
-Bachelor of Technology in Computer Science and Engineering · `2025`
+### Indian Institute of Information Technology, Kalyani
 
----
+**Bachelor of Technology — Computer Science and Engineering** · `2024`
 
-## 📊 GitHub Stats
+IIIT Kalyani is a centrally funded technical institute in Kalyani, West Bengal, set up under the Government of India's Public–Private Partnership (PPP) scheme for IIITs, and declared an **Institute of National Importance** under the IIIT (PPP) Act, 2017.
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shivamsingh&show_icons=true&count_private=true&card_width=450" alt="GitHub stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shivamsingh&layout=compact&card_width=450" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.demolab.com/?user=shivamsingh&card_width=450" alt="GitHub streak" />
-</p>
+**Coursework:** Data Structures and Algorithms · Object-Oriented Programming · Database Management Systems · Operating Systems · Computer Networks · Software Engineering
