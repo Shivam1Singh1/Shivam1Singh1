@@ -23,7 +23,7 @@
 
 Software Developer with **2+ years of experience** in Python, Node.js, and the Frappe Framework — building REST APIs, custom business logic, and background jobs. I work across ERP and e-commerce systems, delivering third-party integrations and workflow automation, with a focus on clean, maintainable, and reliable backend code.
 
-- 🌱 Working deep in **Frappe / ERPNext** — custom doctypes, workflows, and server-side automation
+- 🌱 Working deep in **Frappe / ERPNext** — custom DocTypes, workflows, server & client scripts, hooks, REST API, background jobs & scheduler, report builder and script reports, print formats, web forms, dashboards & charts, notifications, webhooks, custom fields & property setters, role-based permissions, and the Bench CLI
 - 🎓 **B.Tech in Computer Science and Engineering**, IIIT Kalyani
 - 📫 **shivamsingh1603mar@gmail.com**
 
@@ -46,7 +46,7 @@ Software Developer with **2+ years of experience** in Python, Node.js, and the F
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
-**What I build with it:** REST APIs · custom business logic · background jobs · webhooks and third-party integrations · server-side scripting · custom doctypes, workflows and permissions · ERPNext module customization (Manufacturing, Stock, HRMS, Asset Management)
+**What I build with it:** RESTful API design and development · authentication and role-based access control · custom business logic · server-side scripting · database-driven applications · background jobs and task scheduling · caching and performance optimization · webhooks and event-driven workflows · third-party service and payment integrations · file handling and data import/export · automated emails and notifications · reporting and analytics · error handling, logging and debugging · scalable and maintainable service architecture
 
 ### Frontend
 
@@ -55,7 +55,7 @@ Software Developer with **2+ years of experience** in Python, Node.js, and the F
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-**What I build with it:** responsive UIs · component-based architecture · state management · consuming REST APIs
+**What I build with it:** responsive, mobile-first user interfaces · reusable component-based architecture · single-page applications · client-side routing · local and global state management · REST API consumption with loading and error states · dynamic forms and input validation · authentication flows and protected routes · interactive dashboards and data tables · cross-browser compatibility · accessibility best practices · performance optimization with lazy loading and code splitting · clean, consistent and intuitive user experiences
 
 ### Databases
 
@@ -63,7 +63,7 @@ Software Developer with **2+ years of experience** in Python, Node.js, and the F
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
-**What I do with it:** schema design · writing and optimizing queries · joins and aggregations · relational and document modelling
+**What I do with it:** schema design and normalization · writing and optimizing complex queries · joins, subqueries and aggregations · indexing and query performance tuning · relational and document data modelling · defining relationships and constraints · transactions and data integrity · aggregation pipelines · data migration and transformation · backup and restoration · designing efficient data access for scalable applications
 
 ### Tools & Platforms
 
@@ -75,25 +75,14 @@ Software Developer with **2+ years of experience** in Python, Node.js, and the F
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-**What I use it for:** version control and branching workflows · containerized development · API testing and debugging · issue tracking and sprint management · working on Linux servers and the command line
-
-### Core Computer Science
-
-| Subject | What it covers |
-|---|---|
-| **Data Structures & Algorithms** | Arrays, strings, linked lists, stacks, queues, trees, graphs, hashing, sorting, searching, recursion, time and space complexity |
-| **Object-Oriented Programming** | Classes and objects, encapsulation, inheritance, polymorphism, abstraction |
-| **DBMS** | ER modelling, normalization, indexing, transactions, ACID properties, SQL |
-| **Operating Systems** | Processes and threads, scheduling, concurrency, deadlocks, memory management |
+**What I use it for:** version control with structured branching workflows · pull requests and code reviews · containerized development and consistent environments · API testing, documentation and debugging · issue tracking and sprint management · working on Linux servers and the command line · shell scripting for routine tasks · deployment and server configuration · log monitoring and troubleshooting · collaborating effectively within development teams
 
 ---
 
 ## 🎓 Education
 
-### Indian Institute of Information Technology, Kalyani
+### Bachelor of Technology, Computer Science and Engineering · 2025
 
-**Bachelor of Technology — Computer Science and Engineering** · `2024`
-
-IIIT Kalyani is a centrally funded technical institute in Kalyani, West Bengal, set up under the Government of India's Public–Private Partnership (PPP) scheme for IIITs, and declared an **Institute of National Importance** under the IIIT (PPP) Act, 2017.
-
-**Coursework:** Data Structures and Algorithms · Object-Oriented Programming · Database Management Systems · Operating Systems · Computer Networks · Software Engineering
+Indian Institute of Information Technology, Kalyani
+<br/>
+Kalyani, West Bengal, India
