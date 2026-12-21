@@ -86,3 +86,6 @@ Software Developer with **2+ years of experience** in Python, Node.js, and the F
 Indian Institute of Information Technology, Kalyani
 <br/>
 Kalyani, West Bengal, India
+
+**Coursework:** Data Structures and Algorithms · Object-Oriented Programming · Database Management Systems · Operating Systems · Computer Networks · Software Engineering · Artificial Intelligence · Machine Learning · Deep Learning · Natural Language Processing · Cryptography and Network Security · Formal Languages and Automata Theory · Compiler Design · Computer Organization and Architecture · Theory of Computation · Discrete Mathematics · Probability and Statistics · Software Testing
+****
